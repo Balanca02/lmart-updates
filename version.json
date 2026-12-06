@@ -1,10 +1,10 @@
 {
-    "changelog":  "ID exclusivo por instalação. Fornecedores autorizados podem atualizar a DNS deste aparelho pelo painel de ativação.",
+    "changelog":  "ID curto do aparelho, botão de identificação ajustado para TV e gerenciamento de nomes e DNS pelo painel.",
     "minimumNativeVersion":  314,
-    "versionName":  "1.314",
-    "zipUrl":  "https://raw.githubusercontent.com/Balanca02/lmart-updates/a3071db123d0ff55ec00b89612978298931f84b8/dist-314.zip",
-    "versionCode":  314,
+    "versionName":  "1.315",
+    "zipUrl":  "https://raw.githubusercontent.com/Balanca02/lmart-updates/c13260eccaaeb363a009e0a55b73f54028230dfc/dist-315.zip",
+    "versionCode":  315,
     "mandatory":  false,
-    "apkUrl":  "https://raw.githubusercontent.com/Balanca02/lmart-updates/a3071db123d0ff55ec00b89612978298931f84b8/LmartDigital.apk",
-    "checksum":  "7018506c070bc5cdce72bed253e58d051cfd50474e095f9e8eecee5098e97f6c"
+    "apkUrl":  "https://raw.githubusercontent.com/Balanca02/lmart-updates/c13260eccaaeb363a009e0a55b73f54028230dfc/LmartDigital.apk",
+    "checksum":  "ef4c9dbdb319ee929e71c7e9e2ef853018bada966c88a8f342fdfb4a659ce43c"
 }
