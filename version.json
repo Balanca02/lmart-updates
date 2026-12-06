@@ -1,10 +1,10 @@
 {
-    "changelog":  "Nova versao 1.313 com atualizacao instantanea no app!",
-    "minimumNativeVersion":  308,
-    "versionName":  "1.313",
-    "zipUrl":  "https://raw.githubusercontent.com/Balanca02/lmart-updates/ab86e5b071286e3dedb6d84ef409f09b33e9f5f5/dist-313.zip",
-    "versionCode":  313,
+    "changelog":  "ID exclusivo por instalação. Fornecedores autorizados podem atualizar a DNS deste aparelho pelo painel de ativação.",
+    "minimumNativeVersion":  314,
+    "versionName":  "1.314",
+    "zipUrl":  "https://raw.githubusercontent.com/Balanca02/lmart-updates/a3071db123d0ff55ec00b89612978298931f84b8/dist-314.zip",
+    "versionCode":  314,
     "mandatory":  false,
-    "apkUrl":  "https://raw.githubusercontent.com/Balanca02/lmart-updates/ab86e5b071286e3dedb6d84ef409f09b33e9f5f5/LmartDigital.apk",
-    "checksum":  "2adff3e1355babf4b75e8f9ae72d80a411b80b86fe0371f7da66a0a751afa152"
+    "apkUrl":  "https://raw.githubusercontent.com/Balanca02/lmart-updates/a3071db123d0ff55ec00b89612978298931f84b8/LmartDigital.apk",
+    "checksum":  "7018506c070bc5cdce72bed253e58d051cfd50474e095f9e8eecee5098e97f6c"
 }
