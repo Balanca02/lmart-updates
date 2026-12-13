@@ -1,10 +1,10 @@
 {
-  "changelog": "Novidades na barra lateral: descubra canais, filmes e séries adicionados, com cartazes e data de inclusão quando disponível.",
-  "minimumNativeVersion": 317,
-  "zipUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/8c0dcc77093e24b23c29f5470cbe9bc7c74d4dd9/dist-317.zip",
-  "versionCode": 317,
+  "apkUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/9b3299ff87bbcc967bbafaab2b614ad52130b15d/LmartDigital.apk",
   "mandatory": false,
-  "apkUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/8c0dcc77093e24b23c29f5470cbe9bc7c74d4dd9/LmartDigital.apk",
-  "versionName": "1.317",
-  "checksum": "9b4d679c81fbb39b5f57ce308f4cd912d6d659ce876f0e09f30818b44f2581c1"
+  "versionCode": 318,
+  "minimumNativeVersion": 318,
+  "changelog": "O aviso de travamento em SD agora tem dicas para testar outro canal, reiniciar a conexão e pedir ajuda ao revendedor.",
+  "versionName": "1.318",
+  "zipUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/9b3299ff87bbcc967bbafaab2b614ad52130b15d/dist-318.zip",
+  "checksum": "824411c710ba75f43ad2802a35d53c13289e93f06ba66c197c39b12ebcf60cd9"
 }
