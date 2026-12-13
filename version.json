@@ -1,10 +1,10 @@
 {
-    "changelog":  "O painel Android agora recebe os endereços já cadastrados no aparelho para facilitar a edição por cliente.",
-    "minimumNativeVersion":  314,
-    "versionName":  "1.316",
-    "zipUrl":  "https://raw.githubusercontent.com/Balanca02/lmart-updates/d6160d615fdcf83a8ea63ed624e6e6fe6040dd0d/dist-316.zip",
-    "versionCode":  316,
-    "mandatory":  false,
-    "apkUrl":  "https://raw.githubusercontent.com/Balanca02/lmart-updates/d6160d615fdcf83a8ea63ed624e6e6fe6040dd0d/LmartDigital.apk",
-    "checksum":  "31ac3ae34186a044029c2cd09dce28cd23e0391c4c5dbfda285ec02b99abfdec"
+  "changelog": "Novidades na barra lateral: descubra canais, filmes e séries adicionados, com cartazes e data de inclusão quando disponível.",
+  "minimumNativeVersion": 317,
+  "zipUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/8c0dcc77093e24b23c29f5470cbe9bc7c74d4dd9/dist-317.zip",
+  "versionCode": 317,
+  "mandatory": false,
+  "apkUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/8c0dcc77093e24b23c29f5470cbe9bc7c74d4dd9/LmartDigital.apk",
+  "versionName": "1.317",
+  "checksum": "9b4d679c81fbb39b5f57ce308f4cd912d6d659ce876f0e09f30818b44f2581c1"
 }
