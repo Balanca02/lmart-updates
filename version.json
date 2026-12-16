@@ -1,10 +1,10 @@
 {
-  "apkUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/7119506b72e56ccb1d99c416c32f60f9353ea453/LmartDigital.apk",
+  "zipUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/b2afebaa0e099d9ac206df9e330463cd3eb0b93a/dist-327.zip",
+  "changelog": "Android TV usa uma superfície de vídeo separada na prévia de canais para reduzir piscadas ao navegar pelo controle.",
+  "versionName": "1.327",
+  "versionCode": 327,
+  "apkUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/b2afebaa0e099d9ac206df9e330463cd3eb0b93a/LmartDigital.apk",
+  "minimumNativeVersion": 327,
   "mandatory": false,
-  "minimumNativeVersion": 325,
-  "versionName": "1.326",
-  "versionCode": 326,
-  "zipUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/7119506b72e56ccb1d99c416c32f60f9353ea453/dist-326.zip",
-  "changelog": "Navegação mais leve na TV ao vivo. A prévia continua tocando ao navegar nas categorias e só troca quando outro canal é selecionado.",
-  "checksum": "4da3f26d04a5c8739003d631c4724f403004f155853b696ea0214ba28de0b19e"
+  "checksum": "60a2269e7cb2f4343d166fe2420a1513ce443eff288d60d548a0d6daff59c02f"
 }
