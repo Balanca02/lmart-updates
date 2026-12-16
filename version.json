@@ -1,10 +1,10 @@
 {
-  "zipUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/0b947771a2fc819fcab613e554997b7a317d2339/dist-320.zip",
-  "versionCode": 320,
+  "apkUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/2c7835b8837dd4f73eac44d4c867750c010580ea/LmartDigital.apk",
   "minimumNativeVersion": 320,
-  "apkUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/0b947771a2fc819fcab613e554997b7a317d2339/LmartDigital.apk",
-  "changelog": "Canais ao vivo: ajustes no botão OK e nas setas do Replay, navegação entre canais e categorias e mais espaço para a programação abaixo da prévia.",
+  "versionCode": 321,
+  "zipUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/2c7835b8837dd4f73eac44d4c867750c010580ea/dist-321.zip",
+  "changelog": "Filmes e séries com categorias verticais na TV, foco destacado no controle, carregamento de capas por proximidade e nova tentativa automática em caso de falha. Otimizações no catálogo e na busca.",
   "mandatory": false,
-  "versionName": "1.320",
-  "checksum": "2b7e4c47d0afe85b4282668ccabb4fa1f23f4ef9fd2d708de7c5236a1a89614a"
+  "versionName": "1.321",
+  "checksum": "04e94c98140eb0a2193def73ec85aedb76506ce81a904fc7adc2ffb9f939c9e2"
 }
