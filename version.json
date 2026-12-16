@@ -1,10 +1,10 @@
 {
-  "apkUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/8e3b6888558d6fc260d1d9c1c9c2889a92665661/LmartDigital.apk",
-  "versionCode": 319,
-  "versionName": "1.319",
+  "zipUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/0b947771a2fc819fcab613e554997b7a317d2339/dist-320.zip",
+  "versionCode": 320,
+  "minimumNativeVersion": 320,
+  "apkUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/0b947771a2fc819fcab613e554997b7a317d2339/LmartDigital.apk",
+  "changelog": "Canais ao vivo: ajustes no botão OK e nas setas do Replay, navegação entre canais e categorias e mais espaço para a programação abaixo da prévia.",
   "mandatory": false,
-  "changelog": "Nova tela de canais ao vivo com guia e qualidade em destaque. Smart Buffer por canal, Replay em transmissões compatíveis e LMART Connect com código de seis dígitos para sincronizar perfis, favoritos e progresso.",
-  "zipUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/8e3b6888558d6fc260d1d9c1c9c2889a92665661/dist-319.zip",
-  "minimumNativeVersion": 319,
-  "checksum": "e548b76ea70db10ec1029ea95d4079affb50bacb93740563efdfced96a289f27"
+  "versionName": "1.320",
+  "checksum": "2b7e4c47d0afe85b4282668ccabb4fa1f23f4ef9fd2d708de7c5236a1a89614a"
 }
