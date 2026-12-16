@@ -1,10 +1,10 @@
 {
-  "versionName": "1.334",
-  "changelog": "Categorias com cards e destaque de foco. Navegação dos trailers por controle remoto aprimorada.",
-  "apkUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/2d9dd08e8288f092e725285e6874a4ebad2ae8f2/LmartDigital.apk",
-  "mandatory": false,
-  "zipUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/2d9dd08e8288f092e725285e6874a4ebad2ae8f2/dist-334.zip",
+  "apkUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/569df59f56c1425d5938cbbc4d5036f857c0daae/LmartDigital.apk",
+  "versionCode": 335,
+  "zipUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/569df59f56c1425d5938cbbc4d5036f857c0daae/dist-335.zip",
+  "versionName": "1.335",
   "minimumNativeVersion": 334,
-  "versionCode": 334,
-  "checksum": "b00d260eb2872a9d97f7439adb1cd0e618ed5ca2ec2c08de1be96561730c09be"
+  "changelog": "Restaura o tamanho e o visual anteriores da barra de categorias na TV.",
+  "mandatory": false,
+  "checksum": "f85adae977140073bc653adb9d294154737f564519825877802f1c3a76116c41"
 }
