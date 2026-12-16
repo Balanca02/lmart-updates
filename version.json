@@ -1,10 +1,10 @@
 {
-  "apkUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/616b0a43346603a608377d148af8c7dc2c501c35/LmartDigital.apk",
-  "changelog": "Nova entrada e login, histórico compacto no celular e tablet e recuperação de capas nas sugestões de filmes e séries.",
-  "versionCode": 333,
-  "minimumNativeVersion": 329,
-  "versionName": "1.333",
-  "zipUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/616b0a43346603a608377d148af8c7dc2c501c35/dist-333.zip",
+  "versionName": "1.334",
+  "changelog": "Categorias com cards e destaque de foco. Navegação dos trailers por controle remoto aprimorada.",
+  "apkUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/2d9dd08e8288f092e725285e6874a4ebad2ae8f2/LmartDigital.apk",
   "mandatory": false,
-  "checksum": "57122f1b32c126fc6174247b6e59645734d4e634b778fbe3f25c4aea7b0b7990"
+  "zipUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/2d9dd08e8288f092e725285e6874a4ebad2ae8f2/dist-334.zip",
+  "minimumNativeVersion": 334,
+  "versionCode": 334,
+  "checksum": "b00d260eb2872a9d97f7439adb1cd0e618ed5ca2ec2c08de1be96561730c09be"
 }
