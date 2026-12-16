@@ -1,10 +1,10 @@
 {
-  "apkUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/569df59f56c1425d5938cbbc4d5036f857c0daae/LmartDigital.apk",
-  "versionCode": 335,
-  "zipUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/569df59f56c1425d5938cbbc4d5036f857c0daae/dist-335.zip",
-  "versionName": "1.335",
-  "minimumNativeVersion": 334,
-  "changelog": "Restaura o tamanho e o visual anteriores da barra de categorias na TV.",
+  "changelog": "Corrige a altura e a rolagem das categorias de filmes e séries em celulares pequenos.",
   "mandatory": false,
-  "checksum": "f85adae977140073bc653adb9d294154737f564519825877802f1c3a76116c41"
+  "versionCode": 336,
+  "versionName": "1.336",
+  "apkUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/4548d1854f65fa5363edd686cf21b4a8fb677e0e/LmartDigital.apk",
+  "minimumNativeVersion": 334,
+  "zipUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/4548d1854f65fa5363edd686cf21b4a8fb677e0e/dist-336.zip",
+  "checksum": "6ef9fc848ab92a3737b0f57016fd02eb30eab40ef45c73d9e75a7350dac69d1c"
 }
