@@ -1,10 +1,10 @@
 {
-  "apkUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/9b3299ff87bbcc967bbafaab2b614ad52130b15d/LmartDigital.apk",
+  "apkUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/8e3b6888558d6fc260d1d9c1c9c2889a92665661/LmartDigital.apk",
+  "versionCode": 319,
+  "versionName": "1.319",
   "mandatory": false,
-  "versionCode": 318,
-  "minimumNativeVersion": 318,
-  "changelog": "O aviso de travamento em SD agora tem dicas para testar outro canal, reiniciar a conexão e pedir ajuda ao revendedor.",
-  "versionName": "1.318",
-  "zipUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/9b3299ff87bbcc967bbafaab2b614ad52130b15d/dist-318.zip",
-  "checksum": "824411c710ba75f43ad2802a35d53c13289e93f06ba66c197c39b12ebcf60cd9"
+  "changelog": "Nova tela de canais ao vivo com guia e qualidade em destaque. Smart Buffer por canal, Replay em transmissões compatíveis e LMART Connect com código de seis dígitos para sincronizar perfis, favoritos e progresso.",
+  "zipUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/8e3b6888558d6fc260d1d9c1c9c2889a92665661/dist-319.zip",
+  "minimumNativeVersion": 319,
+  "checksum": "e548b76ea70db10ec1029ea95d4079affb50bacb93740563efdfced96a289f27"
 }
