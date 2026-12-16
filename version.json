@@ -1,10 +1,10 @@
 {
   "mandatory": false,
-  "minimumNativeVersion": 322,
-  "zipUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/e4b31a3139edca90d0e60d8873563386bd16a509/dist-323.zip",
-  "apkUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/e4b31a3139edca90d0e60d8873563386bd16a509/LmartDigital.apk",
-  "versionName": "1.323",
-  "changelog": "TV Android com prévia ao vivo maior, cards compactos em Últimos assistidos e menu lateral com espaçamento uniforme.",
-  "versionCode": 323,
-  "checksum": "0e52e2063b061f8cea101dd9a61c094f3208c586a0d00739f0dc6fb94b6010a4"
+  "zipUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/d8d85e00c557ddcc7f35710284d8bd456b6ac180/dist-324.zip",
+  "minimumNativeVersion": 324,
+  "changelog": "Prévia ao vivo em toda a largura do painel na TV. Replay com reserva ampliada e comandos consecutivos durante o carregamento em canais compatíveis.",
+  "versionCode": 324,
+  "versionName": "1.324",
+  "apkUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/d8d85e00c557ddcc7f35710284d8bd456b6ac180/LmartDigital.apk",
+  "checksum": "041a5af0090f22c0b0c3a4f38012d087781f1e994e996d99a0e85a5d6d6a28be"
 }
