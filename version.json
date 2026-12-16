@@ -1,10 +1,10 @@
 {
-  "zipUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/c09bbd634d68251db508e57080b0fa4b04034e76/dist-329.zip",
-  "versionName": "1.329",
-  "changelog": "Prévia da Android TV em janela independente, recuperação de playlist parada e opção de tentar novamente.",
+  "apkUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/fdc1dc2819ba491f583cced5168e7b34dd63c722/LmartDigital.apk",
   "minimumNativeVersion": 329,
-  "apkUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/c09bbd634d68251db508e57080b0fa4b04034e76/LmartDigital.apk",
+  "zipUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/fdc1dc2819ba491f583cced5168e7b34dd63c722/dist-330.zip",
+  "versionName": "1.330",
+  "versionCode": 330,
   "mandatory": false,
-  "versionCode": 329,
-  "checksum": "125fda1f649aba3454a881aa36727a2993056d268ce417cf4148e27225affea1"
+  "changelog": "Filmes e séries na TV com foco imediato, carregamento antecipado das próximas capas e miniaturas menores quando disponíveis.",
+  "checksum": "0f4baf72ae60b63392f9bc69250d1756dced5b793a911a8476aa800c607a05f8"
 }
