@@ -1,10 +1,10 @@
 {
-  "apkUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/2c7835b8837dd4f73eac44d4c867750c010580ea/LmartDigital.apk",
-  "minimumNativeVersion": 320,
-  "versionCode": 321,
-  "zipUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/2c7835b8837dd4f73eac44d4c867750c010580ea/dist-321.zip",
-  "changelog": "Filmes e séries com categorias verticais na TV, foco destacado no controle, carregamento de capas por proximidade e nova tentativa automática em caso de falha. Otimizações no catálogo e na busca.",
+  "apkUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/6345f0c520139bb2d26915c6d6662e369d84f11d/LmartDigital.apk",
+  "minimumNativeVersion": 322,
+  "zipUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/6345f0c520139bb2d26915c6d6662e369d84f11d/dist-322.zip",
+  "versionCode": 322,
+  "versionName": "1.322",
   "mandatory": false,
-  "versionName": "1.321",
-  "checksum": "04e94c98140eb0a2193def73ec85aedb76506ce81a904fc7adc2ffb9f939c9e2"
+  "changelog": "TV ao vivo com prévia menor e guia compacto, navegação nas categorias, Sair abaixo de Servidores, prioridade ao HLS no modo automático para Replay e ajustes na recuperação após travamentos.",
+  "checksum": "6a5d9f5df49d8d5af3f931f6423b924b436c997df3cbef249739241a68b757cb"
 }
