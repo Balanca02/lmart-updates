@@ -1,10 +1,10 @@
 {
-  "apkUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/5abfaeb9aec0a58fc8892ff1982154397e49f4df/LmartDigital.apk",
-  "zipUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/5abfaeb9aec0a58fc8892ff1982154397e49f4df/dist-328.zip",
-  "changelog": "Prévia nativa sem vídeo duplicado, foco mais leve na TV, recuperação de capas e suporte a endereços relativos do catálogo.",
-  "minimumNativeVersion": 327,
-  "versionCode": 328,
-  "versionName": "1.328",
+  "zipUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/c09bbd634d68251db508e57080b0fa4b04034e76/dist-329.zip",
+  "versionName": "1.329",
+  "changelog": "Prévia da Android TV em janela independente, recuperação de playlist parada e opção de tentar novamente.",
+  "minimumNativeVersion": 329,
+  "apkUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/c09bbd634d68251db508e57080b0fa4b04034e76/LmartDigital.apk",
   "mandatory": false,
-  "checksum": "71bc8270fc5912eaee9f7d725ecaaae51a7f1e19d6282ac82448d82b152607d8"
+  "versionCode": 329,
+  "checksum": "125fda1f649aba3454a881aa36727a2993056d268ce417cf4148e27225affea1"
 }
