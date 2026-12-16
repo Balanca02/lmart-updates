@@ -1,10 +1,10 @@
 {
-  "zipUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/b2afebaa0e099d9ac206df9e330463cd3eb0b93a/dist-327.zip",
-  "changelog": "Android TV usa uma superfície de vídeo separada na prévia de canais para reduzir piscadas ao navegar pelo controle.",
-  "versionName": "1.327",
-  "versionCode": 327,
-  "apkUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/b2afebaa0e099d9ac206df9e330463cd3eb0b93a/LmartDigital.apk",
+  "apkUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/5abfaeb9aec0a58fc8892ff1982154397e49f4df/LmartDigital.apk",
+  "zipUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/5abfaeb9aec0a58fc8892ff1982154397e49f4df/dist-328.zip",
+  "changelog": "Prévia nativa sem vídeo duplicado, foco mais leve na TV, recuperação de capas e suporte a endereços relativos do catálogo.",
   "minimumNativeVersion": 327,
+  "versionCode": 328,
+  "versionName": "1.328",
   "mandatory": false,
-  "checksum": "60a2269e7cb2f4343d166fe2420a1513ce443eff288d60d548a0d6daff59c02f"
+  "checksum": "71bc8270fc5912eaee9f7d725ecaaae51a7f1e19d6282ac82448d82b152607d8"
 }
