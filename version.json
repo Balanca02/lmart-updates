@@ -1,10 +1,10 @@
 {
-  "changelog": "Replay em canais HLS compatíveis agora usa o vídeo recente mantido na memória mesmo quando a lista do servidor avança. Ajustes nos toques consecutivos e no retorno ao vivo.",
-  "minimumNativeVersion": 325,
-  "zipUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/f67c3781f371783f2433a6599d66d33943aabb5d/dist-325.zip",
-  "versionCode": 325,
-  "versionName": "1.325",
-  "apkUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/f67c3781f371783f2433a6599d66d33943aabb5d/LmartDigital.apk",
+  "apkUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/7119506b72e56ccb1d99c416c32f60f9353ea453/LmartDigital.apk",
   "mandatory": false,
-  "checksum": "db07b2601588ff78fcba0cb850c24bcc63fdcf1b765cacb227b81650653b01fe"
+  "minimumNativeVersion": 325,
+  "versionName": "1.326",
+  "versionCode": 326,
+  "zipUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/7119506b72e56ccb1d99c416c32f60f9353ea453/dist-326.zip",
+  "changelog": "Navegação mais leve na TV ao vivo. A prévia continua tocando ao navegar nas categorias e só troca quando outro canal é selecionado.",
+  "checksum": "4da3f26d04a5c8739003d631c4724f403004f155853b696ea0214ba28de0b19e"
 }
