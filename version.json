@@ -1,10 +1,10 @@
 {
-  "changelog": "Ao sair de um episódio aberto pelo Histórico ou Últimos assistidos, o próximo capítulo fica selecionado na série. Perfis, histórico, favoritos, lista e progresso são sincronizados com a web na mesma conta e servidor compatível.",
+  "changelog": "O LMART Connect mostra o horário da sincronização e permite sincronizar sem código nos servidores compatíveis. Use a mesma conta e servidor no app e na web.",
   "mandatory": false,
-  "versionCode": 337,
-  "versionName": "1.337",
-  "apkUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/36fcca79f1b016a3d55427a312adae7a6ab9ef11/LmartDigital.apk",
+  "versionCode": 338,
+  "versionName": "1.338",
+  "apkUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/2586920642b0043dc520175470f37ac587dc9bdd/LmartDigital.apk",
   "minimumNativeVersion": 334,
-  "zipUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/36fcca79f1b016a3d55427a312adae7a6ab9ef11/dist-337.zip",
-  "checksum": "51247d21fc2a888d08b8e819b8edaf13fd6b6cdef754f479e8058700e0cc68f1"
+  "zipUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/2586920642b0043dc520175470f37ac587dc9bdd/dist-338.zip",
+  "checksum": "51141dfe969d3a0c45992e5dae2cbe5ad82ec0f18bb60ce4ff86df47f81dd798"
 }
