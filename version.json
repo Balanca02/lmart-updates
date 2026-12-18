@@ -1,10 +1,10 @@
 {
-  "changelog": "O LMART Connect mostra o horário da sincronização e permite sincronizar sem código nos servidores compatíveis. Use a mesma conta e servidor no app e na web.",
+  "changelog": "Monitor de audiência para Android. O app informa quando está aberto. Em ID do aparelho · DNS você pode compartilhar o modelo e o título em reprodução com o administrador.",
+  "minimumNativeVersion": 339,
+  "versionName": "1.339",
+  "zipUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/af6384799467754b49c66960b8ebd612777933f0/dist-339.zip",
+  "versionCode": 339,
   "mandatory": false,
-  "versionCode": 338,
-  "versionName": "1.338",
-  "apkUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/2586920642b0043dc520175470f37ac587dc9bdd/LmartDigital.apk",
-  "minimumNativeVersion": 334,
-  "zipUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/2586920642b0043dc520175470f37ac587dc9bdd/dist-338.zip",
-  "checksum": "51141dfe969d3a0c45992e5dae2cbe5ad82ec0f18bb60ce4ff86df47f81dd798"
+  "apkUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/af6384799467754b49c66960b8ebd612777933f0/LmartDigital.apk",
+  "checksum": "b9f0d4070f3e7647f3c504c559cbc59074810c52dd81fc1198fc091813ca1c0c"
 }
