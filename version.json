@@ -1,10 +1,10 @@
 {
-  "apkUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/f8d3a4f2ced8a20db722ad44abf4c77a9d1bf8b9/LmartDigital.apk",
+  "versionCode": 354,
+  "apkUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/92313ae9c6cfa43d64a2d17cc12026200d01009c/LmartDigital.apk",
   "mandatory": false,
-  "changelog": "Levar comigo por QR Code, Radar de futebol com alertas de gol, destaque de novidades e melhorias na prévia dos canais. Instale o APK para receber os novos recursos.",
-  "versionCode": 353,
-  "zipUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/f8d3a4f2ced8a20db722ad44abf4c77a9d1bf8b9/dist-353.zip",
-  "minimumNativeVersion": 353,
-  "versionName": "1.353",
-  "checksum": "2b5d7a2a298e498481819a9d5a18e693dc82890ea8052e60e2212ace51a78c44"
+  "minimumNativeVersion": 354,
+  "zipUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/92313ae9c6cfa43d64a2d17cc12026200d01009c/dist-354.zip",
+  "versionName": "1.354",
+  "changelog": "Radar de futebol com bola no canto para rever o último placar. Toque na bola ou pressione OK para abrir o aviso novamente.",
+  "checksum": "6530a76b4709f3b423265040a0866061112ab5b9b1766d3cce1c66e2fa93f25d"
 }
