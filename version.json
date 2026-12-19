@@ -1,10 +1,10 @@
 {
-  "versionCode": 354,
-  "apkUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/92313ae9c6cfa43d64a2d17cc12026200d01009c/LmartDigital.apk",
+  "zipUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/0c8092d38e887d23c504210f676e44ca6d9f9d96/dist-357.zip",
   "mandatory": false,
-  "minimumNativeVersion": 354,
-  "zipUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/92313ae9c6cfa43d64a2d17cc12026200d01009c/dist-354.zip",
-  "versionName": "1.354",
-  "changelog": "Radar de futebol com bola no canto para rever o último placar. Toque na bola ou pressione OK para abrir o aviso novamente.",
-  "checksum": "6530a76b4709f3b423265040a0866061112ab5b9b1766d3cce1c66e2fa93f25d"
+  "minimumNativeVersion": 357,
+  "apkUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/0c8092d38e887d23c504210f676e44ca6d9f9d96/LmartDigital.apk",
+  "versionName": "1.357",
+  "changelog": "Smart Buffer 2.0 com Modo Turbo, perfis de reprodução, ajuste de reserva por canal e velocímetro no rodapé da TV ao vivo. Instale o APK para receber os novos recursos.",
+  "versionCode": 357,
+  "checksum": "e0bb03097c08c6d40e4c4787b0cccd9746b8095a6cdbabb22ae3fb28d0725270"
 }
