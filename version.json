@@ -1,10 +1,10 @@
 {
-    "changelog":  "Melhorias de desempenho e correção das capas em Últimos assistidos.",
-    "minimumNativeVersion":  339,
-    "versionName":  "1.341",
-    "zipUrl":  "https://raw.githubusercontent.com/Balanca02/lmart-updates/32421dfe6e7fa675838458a5e739f254edc5e509/dist-341.zip",
-    "versionCode":  341,
-    "mandatory":  false,
-    "apkUrl":  "https://raw.githubusercontent.com/Balanca02/lmart-updates/32421dfe6e7fa675838458a5e739f254edc5e509/LmartDigital.apk",
-    "checksum":  "b10765663e871287c38e87f780a3e270ff57909acb789f00c6898dd1dcc87ff1"
+  "apkUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/f8d3a4f2ced8a20db722ad44abf4c77a9d1bf8b9/LmartDigital.apk",
+  "mandatory": false,
+  "changelog": "Levar comigo por QR Code, Radar de futebol com alertas de gol, destaque de novidades e melhorias na prévia dos canais. Instale o APK para receber os novos recursos.",
+  "versionCode": 353,
+  "zipUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/f8d3a4f2ced8a20db722ad44abf4c77a9d1bf8b9/dist-353.zip",
+  "minimumNativeVersion": 353,
+  "versionName": "1.353",
+  "checksum": "2b5d7a2a298e498481819a9d5a18e693dc82890ea8052e60e2212ace51a78c44"
 }
