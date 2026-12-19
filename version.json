@@ -1,10 +1,10 @@
 {
-  "zipUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/0c8092d38e887d23c504210f676e44ca6d9f9d96/dist-357.zip",
-  "mandatory": false,
-  "minimumNativeVersion": 357,
-  "apkUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/0c8092d38e887d23c504210f676e44ca6d9f9d96/LmartDigital.apk",
-  "versionName": "1.357",
-  "changelog": "Smart Buffer 2.0 com Modo Turbo, perfis de reprodução, ajuste de reserva por canal e velocímetro no rodapé da TV ao vivo. Instale o APK para receber os novos recursos.",
-  "versionCode": 357,
-  "checksum": "e0bb03097c08c6d40e4c4787b0cccd9746b8095a6cdbabb22ae3fb28d0725270"
+    "changelog":  "Nova versao 1.358 com atualizacao instantanea no app!",
+    "minimumNativeVersion":  358,
+    "versionName":  "1.358",
+    "zipUrl":  "https://raw.githubusercontent.com/Balanca02/lmart-updates/61b74b93d82f0392445da883d5c59193da2e105e/dist-358.zip",
+    "versionCode":  358,
+    "mandatory":  false,
+    "apkUrl":  "https://raw.githubusercontent.com/Balanca02/lmart-updates/61b74b93d82f0392445da883d5c59193da2e105e/LmartDigital.apk",
+    "checksum":  "af3ee5f2eefea0445d7114bdcb6f9d3aeafb0c6fd4896390b899f1de80129f16"
 }
