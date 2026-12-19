@@ -1,10 +1,10 @@
 {
-  "changelog": "Atualização disponível para a versão 1.339.",
+  "changelog": "Melhorias de desempenho na verificação de atualizações.",
   "minimumNativeVersion": 339,
-  "versionName": "1.339",
-  "zipUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/af6384799467754b49c66960b8ebd612777933f0/dist-339.zip",
-  "versionCode": 339,
+  "versionName": "1.340",
+  "zipUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/530257e8c55e78b4e50a1763fcc8fed19593eb96/dist-340.zip",
+  "versionCode": 340,
   "mandatory": false,
-  "apkUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/af6384799467754b49c66960b8ebd612777933f0/LmartDigital.apk",
-  "checksum": "b9f0d4070f3e7647f3c504c559cbc59074810c52dd81fc1198fc091813ca1c0c"
+  "apkUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/530257e8c55e78b4e50a1763fcc8fed19593eb96/LmartDigital.apk",
+  "checksum": "4d26094561fe245ebb8732dae2b4ae9d828361a4bfa3ddc68492d9d1a9b1f292"
 }
