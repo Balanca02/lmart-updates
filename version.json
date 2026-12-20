@@ -1,10 +1,10 @@
 {
-    "changelog":  "Nova versao 1.359 com atualizacao instantanea no app!",
-    "minimumNativeVersion":  358,
-    "versionName":  "1.359",
-    "zipUrl":  "https://raw.githubusercontent.com/Balanca02/lmart-updates/8db3e737dcdcdd127743a57568e73aa1b46494cd/dist-359.zip",
-    "versionCode":  359,
-    "mandatory":  false,
-    "apkUrl":  "https://raw.githubusercontent.com/Balanca02/lmart-updates/8db3e737dcdcdd127743a57568e73aa1b46494cd/LmartDigital.apk",
-    "checksum":  "004c881001761f9f34e949cce02fead0d8845220ec3658047358785cedcc8085"
+  "versionCode": 360,
+  "changelog": "Velocímetro acompanha a visibilidade dos controles. Connect acompanha novos servidores e DNS cadastrados no sistema.",
+  "minimumNativeVersion": 360,
+  "versionName": "1.360",
+  "mandatory": false,
+  "zipUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/b44bd0985f90e7ede76215ef7b88a5ade60c04cf/dist-360.zip",
+  "apkUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/b44bd0985f90e7ede76215ef7b88a5ade60c04cf/LmartDigital.apk",
+  "checksum": "215f68dc689732c34029c2873c47c559beca30d00c3f0588df05b362f57b1699"
 }
