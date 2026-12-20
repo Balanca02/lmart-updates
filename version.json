@@ -1,10 +1,10 @@
 {
-  "versionCode": 360,
-  "changelog": "Velocímetro acompanha a visibilidade dos controles. Connect acompanha novos servidores e DNS cadastrados no sistema.",
-  "minimumNativeVersion": 360,
-  "versionName": "1.360",
+  "changelog": "Novo visual verde-água em todas as telas, controles e programação renovados, navegação e alinhamento aprimorados. Levar comigo com pausa, tela cheia e recuperação automática.",
+  "minimumNativeVersion": 361,
+  "versionCode": 361,
+  "zipUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/8e39650c0b6e1e7283ce081ffbf77cafc9c8a560/dist-361.zip",
   "mandatory": false,
-  "zipUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/b44bd0985f90e7ede76215ef7b88a5ade60c04cf/dist-360.zip",
-  "apkUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/b44bd0985f90e7ede76215ef7b88a5ade60c04cf/LmartDigital.apk",
-  "checksum": "215f68dc689732c34029c2873c47c559beca30d00c3f0588df05b362f57b1699"
+  "apkUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/8e39650c0b6e1e7283ce081ffbf77cafc9c8a560/LmartDigital.apk",
+  "versionName": "1.361",
+  "checksum": "7ec7207c13399b4d18edb8395c9abc720abad2eb390c8f384c4a43e422e2ae76"
 }
