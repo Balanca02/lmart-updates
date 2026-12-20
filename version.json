@@ -1,10 +1,10 @@
 {
-    "changelog":  "Nova versao 1.358 com atualizacao instantanea no app!",
+    "changelog":  "Nova versao 1.359 com atualizacao instantanea no app!",
     "minimumNativeVersion":  358,
-    "versionName":  "1.358",
-    "zipUrl":  "https://raw.githubusercontent.com/Balanca02/lmart-updates/61b74b93d82f0392445da883d5c59193da2e105e/dist-358.zip",
-    "versionCode":  358,
+    "versionName":  "1.359",
+    "zipUrl":  "https://raw.githubusercontent.com/Balanca02/lmart-updates/8db3e737dcdcdd127743a57568e73aa1b46494cd/dist-359.zip",
+    "versionCode":  359,
     "mandatory":  false,
-    "apkUrl":  "https://raw.githubusercontent.com/Balanca02/lmart-updates/61b74b93d82f0392445da883d5c59193da2e105e/LmartDigital.apk",
-    "checksum":  "af3ee5f2eefea0445d7114bdcb6f9d3aeafb0c6fd4896390b899f1de80129f16"
+    "apkUrl":  "https://raw.githubusercontent.com/Balanca02/lmart-updates/8db3e737dcdcdd127743a57568e73aa1b46494cd/LmartDigital.apk",
+    "checksum":  "004c881001761f9f34e949cce02fead0d8845220ec3658047358785cedcc8085"
 }
