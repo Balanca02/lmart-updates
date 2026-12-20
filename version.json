@@ -1,10 +1,10 @@
 {
-  "changelog": "Edição de Natal com visual azul, neve, música opcional e menu lateral renovado. Levar comigo agora mostra o nome do canal no celular.",
+  "changelog": "Correção dos ícones dos botões da tela inicial e contorno fino nas capas de filmes e séries.",
   "minimumNativeVersion": 362,
-  "versionCode": 362,
-  "zipUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/d4e978e641d7cb87a5a3827e18d665485b289ecf/dist-362.zip",
+  "versionCode": 363,
+  "zipUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/d9b404e931752b615e778990b255784441946fca/dist-363.zip",
   "mandatory": false,
-  "apkUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/d4e978e641d7cb87a5a3827e18d665485b289ecf/LmartDigital.apk",
-  "versionName": "1.362",
-  "checksum": "86fa5eb9f9f7980d98c35e1d22d95c61494620ba30682ad6caaf4b36c20a6c02"
+  "apkUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/d9b404e931752b615e778990b255784441946fca/LmartDigital.apk",
+  "versionName": "1.363",
+  "checksum": "413c3fa5ea063d011ae5962e6aeda8d55bae62ed4f818f92eac9817f3de46fde"
 }
