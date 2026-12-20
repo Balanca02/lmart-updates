@@ -1,10 +1,10 @@
 {
-  "changelog": "Novo visual verde-água em todas as telas, controles e programação renovados, navegação e alinhamento aprimorados. Levar comigo com pausa, tela cheia e recuperação automática.",
-  "minimumNativeVersion": 361,
-  "versionCode": 361,
-  "zipUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/8e39650c0b6e1e7283ce081ffbf77cafc9c8a560/dist-361.zip",
+  "changelog": "Edição de Natal com visual azul, neve, música opcional e menu lateral renovado. Levar comigo agora mostra o nome do canal no celular.",
+  "minimumNativeVersion": 362,
+  "versionCode": 362,
+  "zipUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/d4e978e641d7cb87a5a3827e18d665485b289ecf/dist-362.zip",
   "mandatory": false,
-  "apkUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/8e39650c0b6e1e7283ce081ffbf77cafc9c8a560/LmartDigital.apk",
-  "versionName": "1.361",
-  "checksum": "7ec7207c13399b4d18edb8395c9abc720abad2eb390c8f384c4a43e422e2ae76"
+  "apkUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/d4e978e641d7cb87a5a3827e18d665485b289ecf/LmartDigital.apk",
+  "versionName": "1.362",
+  "checksum": "86fa5eb9f9f7980d98c35e1d22d95c61494620ba30682ad6caaf4b36c20a6c02"
 }
