@@ -1,10 +1,10 @@
 {
-  "changelog": "Smart Buffer 4.0 com reserva automática ampliada, Doutor LMART 2.0, troca de qualidade com verificação da programação, novo Radar e diagnóstico de filmes.",
-  "versionCode": 368,
+  "apkUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/5f7858e1af384acc1856ddf0bab31bc7af79fe31/LmartDigital.apk",
+  "versionName": "1.369",
+  "zipUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/5f7858e1af384acc1856ddf0bab31bc7af79fe31/dist-369.zip",
+  "changelog": "Neve mais leve em TVs e no modo econômico. A animação continua após o login e volta ao sair da reprodução.",
   "mandatory": false,
-  "apkUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/4dd271a50ef949bf28f6038fd15b826714f43894/LmartDigital.apk",
   "minimumNativeVersion": 368,
-  "versionName": "1.368",
-  "zipUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/4dd271a50ef949bf28f6038fd15b826714f43894/dist-368.zip",
-  "checksum": "7c357d8370b8e1e77d579eea1e88896e098421a76b0d610ae8745278d1ec3075"
+  "versionCode": 369,
+  "checksum": "43379757d38b440857335d946487d2ecff625410d64ed1d2ca868fcfcf1598d0"
 }
