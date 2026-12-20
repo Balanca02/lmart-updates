@@ -1,10 +1,10 @@
 {
-  "apkUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/5f7858e1af384acc1856ddf0bab31bc7af79fe31/LmartDigital.apk",
-  "versionName": "1.369",
-  "zipUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/5f7858e1af384acc1856ddf0bab31bc7af79fe31/dist-369.zip",
-  "changelog": "Neve mais leve em TVs e no modo econômico. A animação continua após o login e volta ao sair da reprodução.",
+  "zipUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/968c51ed8ea72577053e40fecb8b4aae112e9298/dist-370.zip",
   "mandatory": false,
   "minimumNativeVersion": 368,
-  "versionCode": 369,
-  "checksum": "43379757d38b440857335d946487d2ecff625410d64ed1d2ca868fcfcf1598d0"
+  "apkUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/968c51ed8ea72577053e40fecb8b4aae112e9298/LmartDigital.apk",
+  "changelog": "Pré-carregamento de capas de filmes e séries, cache ao voltar às abas e pausa da fila durante a TV ao vivo.",
+  "versionName": "1.370",
+  "versionCode": 370,
+  "checksum": "db05385d56488a2c1f9ebb8b16af85000dba0ee4831a354d742280ff7cddecc4"
 }
