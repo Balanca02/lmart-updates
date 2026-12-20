@@ -1,10 +1,10 @@
 {
-  "versionName": "1.364",
-  "versionCode": 364,
+  "changelog": "Smart Buffer 4.0 com reserva automática ampliada, Doutor LMART 2.0, troca de qualidade com verificação da programação, novo Radar e diagnóstico de filmes.",
+  "versionCode": 368,
   "mandatory": false,
-  "zipUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/696b71fcfebe30e437b8f4128e8e114b9848d54c/dist-364.zip",
-  "apkUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/696b71fcfebe30e437b8f4128e8e114b9848d54c/LmartDigital.apk",
-  "minimumNativeVersion": 364,
-  "changelog": "Smart Buffer 3.0 com aprendizado local, gráfico do Doutor LMART, proteção contra oscilações e prioridade para capas visíveis.",
-  "checksum": "6718b2105c6168579f50748d20bef54eb6d07a73baf0dc7c6404919c6f4c553a"
+  "apkUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/4dd271a50ef949bf28f6038fd15b826714f43894/LmartDigital.apk",
+  "minimumNativeVersion": 368,
+  "versionName": "1.368",
+  "zipUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/4dd271a50ef949bf28f6038fd15b826714f43894/dist-368.zip",
+  "checksum": "7c357d8370b8e1e77d579eea1e88896e098421a76b0d610ae8745278d1ec3075"
 }
