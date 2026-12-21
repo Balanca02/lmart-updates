@@ -1,10 +1,10 @@
 {
-  "changelog": "Nova versao 1.371 com atualizacao instantanea no app!",
-  "minimumNativeVersion": 371,
-  "versionName": "1.371",
-  "zipUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/71ddcc8e2a816b4e4b502caa62fcf29ecbbacf56/dist-371.zip",
-  "versionCode": 371,
+  "changelog": "Smart Buffer 5.0, Instant Play, cache de capas, ajustes nos perfis e monitor de audiência. O compartilhamento de atividade e medições vem ativo por padrão e pode ser desativado em ID do aparelho.",
+  "minimumNativeVersion": 383,
+  "versionName": "1.383",
+  "zipUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/e816b6326edc015790053310931e7d2e32f94f6a/dist-383.zip",
+  "versionCode": 383,
   "mandatory": false,
-  "apkUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/71ddcc8e2a816b4e4b502caa62fcf29ecbbacf56/LmartDigital.apk",
-  "checksum": "d9f23e23b64a21f5f3ce647836f3a2b9d281e82cb82b52117d1ad4360778ac14"
+  "apkUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/e816b6326edc015790053310931e7d2e32f94f6a/LmartDigital.apk",
+  "checksum": "ff7fb50f4b62ea273e34db96796c95310994b3dc00b3178418cd9437caf1d337"
 }
