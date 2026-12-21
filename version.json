@@ -1,10 +1,10 @@
 {
-  "changelog": "Smart Buffer 5.0, Instant Play, cache de capas, ajustes nos perfis e monitor de audiência. O compartilhamento de atividade e medições vem ativo por padrão e pode ser desativado em ID do aparelho.",
-  "minimumNativeVersion": 383,
-  "versionName": "1.383",
-  "zipUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/e816b6326edc015790053310931e7d2e32f94f6a/dist-383.zip",
-  "versionCode": 383,
+  "changelog": "ID do aparelho e Atualizar DNS continuam disponíveis para os revendedores. O controle de compartilhamento de atividade e medições agora fica em Configurações > Privacidade e audiência.",
+  "minimumNativeVersion": 384,
+  "versionName": "1.384",
+  "zipUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/f87f0b948bb16db911c9390c85154c26ea235ec4/dist-384.zip",
+  "versionCode": 384,
   "mandatory": false,
-  "apkUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/e816b6326edc015790053310931e7d2e32f94f6a/LmartDigital.apk",
-  "checksum": "ff7fb50f4b62ea273e34db96796c95310994b3dc00b3178418cd9437caf1d337"
+  "apkUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/f87f0b948bb16db911c9390c85154c26ea235ec4/LmartDigital.apk",
+  "checksum": "32b80f7782db4e4be333ec2d172c49046019e41275e1c52899197512ed353b7a"
 }
