@@ -1,10 +1,10 @@
 {
-  "zipUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/968c51ed8ea72577053e40fecb8b4aae112e9298/dist-370.zip",
+  "changelog": "Nova versao 1.371 com atualizacao instantanea no app!",
+  "minimumNativeVersion": 371,
+  "versionName": "1.371",
+  "zipUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/71ddcc8e2a816b4e4b502caa62fcf29ecbbacf56/dist-371.zip",
+  "versionCode": 371,
   "mandatory": false,
-  "minimumNativeVersion": 368,
-  "apkUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/968c51ed8ea72577053e40fecb8b4aae112e9298/LmartDigital.apk",
-  "changelog": "Pré-carregamento de capas de filmes e séries, cache ao voltar às abas e pausa da fila durante a TV ao vivo.",
-  "versionName": "1.370",
-  "versionCode": 370,
-  "checksum": "db05385d56488a2c1f9ebb8b16af85000dba0ee4831a354d742280ff7cddecc4"
+  "apkUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/71ddcc8e2a816b4e4b502caa62fcf29ecbbacf56/LmartDigital.apk",
+  "checksum": "d9f23e23b64a21f5f3ce647836f3a2b9d281e82cb82b52117d1ad4360778ac14"
 }
