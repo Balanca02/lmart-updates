@@ -1,10 +1,10 @@
 {
-  "changelog": "ID do aparelho e Atualizar DNS continuam disponíveis para os revendedores. O controle de compartilhamento de atividade e medições agora fica em Configurações > Privacidade e audiência.",
-  "minimumNativeVersion": 384,
-  "versionName": "1.384",
-  "zipUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/f87f0b948bb16db911c9390c85154c26ea235ec4/dist-384.zip",
-  "versionCode": 384,
+  "changelog": "Monitor de audiência com versão, servidor e medições de reprodução. Ajustes em Configurações > Privacidade e audiência.",
+  "minimumNativeVersion": 385,
+  "versionName": "1.385",
+  "zipUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/d6186f5fdd5d944fb50a2a3a7f18ebe921385eba/dist-385.zip",
+  "versionCode": 385,
   "mandatory": false,
-  "apkUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/f87f0b948bb16db911c9390c85154c26ea235ec4/LmartDigital.apk",
-  "checksum": "32b80f7782db4e4be333ec2d172c49046019e41275e1c52899197512ed353b7a"
+  "apkUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/d6186f5fdd5d944fb50a2a3a7f18ebe921385eba/LmartDigital.apk",
+  "checksum": "94ef98c9fc39450f0fb286092feb42f2502c667fa7ecd24bdc1819f2a997d5a8"
 }
