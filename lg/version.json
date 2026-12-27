@@ -1,10 +1,13 @@
 {
   "platform": "webos",
-  "version": "1.1.8",
+  "version": "1.4.1",
   "packageUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/main/lg/LmartDigital.ipk",
-  "sha256": "33a5cfc017834ccda76819be4a24d0b3786bc0ce79fd5865fec15bc2f48690b0",
+  "sha256": "3ff9fd3403be467f5d1b4796dae3608299c0cb83307cf980d2c9a3fc3b6ab4f8",
   "notes": [
-    "Botão Sair do app também na tela principal de servidores.",
-    "Saída libera a reprodução antes de fechar o aplicativo LG."
+    "Arena 27 com jogos, notícias, tabela, vídeos e Meu time.",
+    "Agenda com lembretes e avisos de gols enquanto o app estiver aberto.",
+    "Mosaico com áudio selecionável e modo Destaque. Até quatro canais, conforme a TV e o provedor.",
+    "LMART Studio com múltiplas abas de canais por perfil.",
+    "Alertas de episódios novos no aplicativo."
   ]
 }
