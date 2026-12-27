@@ -1,10 +1,10 @@
 {
-  "versionCode": 389,
-  "apkUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/3c076744c90fdb72d86619b0acea0f9eac82abc7/LmartDigital.apk",
-  "zipUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/3c076744c90fdb72d86619b0acea0f9eac82abc7/dist-389.zip",
-  "mandatory": false,
-  "changelog": "Ano Novo 2027 com login centralizado, fogos, perfis e controles em dourado. Zeus Player em primeiro na lista.",
-  "versionName": "1.389",
+  "changelog": "Arena 27 após escolher o perfil adulto. Jogos do dia, canais, tabela do Brasileirão, time favorito, notícias e vídeos.",
   "minimumNativeVersion": 389,
-  "checksum": "0ade67849958e4b9c87b7a7e145dd45aae64e7c51d0bf24eea27457a9b876d0b"
+  "versionName": "1.390",
+  "zipUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/71eaa7cf71110bb25424480696a87c833d266bed/dist-390.zip",
+  "versionCode": 390,
+  "mandatory": false,
+  "apkUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/71eaa7cf71110bb25424480696a87c833d266bed/LmartDigital.apk",
+  "checksum": "15317524b1f8c2d2cfff201a71fbc94bd8a240d0e3691eabf8570b36ceef63ee"
 }
