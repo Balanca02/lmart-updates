@@ -1,12 +1,11 @@
 {
   "platform": "webos",
-  "version": "1.4.3",
+  "version": "1.4.4",
   "packageUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/main/lg/LmartDigital.ipk",
-  "sha256": "2cf208e4e3d91f8b1f08e945d1ba4bc2e3e7f04bcfb676fb946a781381f84c09",
+  "sha256": "25c7175f67319a2c4e765d926e6c31662cc449ac82da2230260e52c3ab8d4d46",
   "notes": [
-    "Login e perfis com o visual de Ano Novo 2027.",
-    "Arena 27 após o perfil adulto, com carregamento dos jogos sob demanda.",
-    "Atalhos de Mosaico e Minhas abas em Canais ao vivo.",
-    "Navegação pelo controle otimizada e novo destaque de áudio no Mosaico."
+    "Correção de canais ao vivo na prévia e na tela cheia em TVs com suporte a MSE.",
+    "Mais tempo para carregar o vídeo e alternativa de reprodução nativa.",
+    "Carregamento de logos e segunda tentativa para capas de filmes e séries."
   ]
 }
