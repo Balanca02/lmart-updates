@@ -1,13 +1,12 @@
 {
   "platform": "webos",
-  "version": "1.4.1",
+  "version": "1.4.2",
   "packageUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/main/lg/LmartDigital.ipk",
-  "sha256": "3ff9fd3403be467f5d1b4796dae3608299c0cb83307cf980d2c9a3fc3b6ab4f8",
+  "sha256": "fb8fd131f4fa6c669f9ee45315a448dc4de304eb99b0e384992e22741b5a2220",
   "notes": [
-    "Arena 27 com jogos, notícias, tabela, vídeos e Meu time.",
-    "Agenda com lembretes e avisos de gols enquanto o app estiver aberto.",
-    "Mosaico com áudio selecionável e modo Destaque. Até quatro canais, conforme a TV e o provedor.",
-    "LMART Studio com múltiplas abas de canais por perfil.",
-    "Alertas de episódios novos no aplicativo."
+    "Painel de Ano Novo 2027 com visual dourado.",
+    "Doutor LMART no player ao vivo, Replay de 10 segundos e retorno ao vivo em canais compatíveis.",
+    "Próximo episódio e alertas de séries durante a reprodução.",
+    "Arena 27, Mosaico com Destaque e abas de canais do LMART Studio."
   ]
 }
