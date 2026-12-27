@@ -1,10 +1,10 @@
 {
-  "versionName": "1.388",
-  "zipUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/15632aec8af9c4f3557d37f966daf087ad9feb38/dist-388.zip",
-  "versionCode": 388,
-  "minimumNativeVersion": 385,
-  "apkUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/15632aec8af9c4f3557d37f966daf087ad9feb38/LmartDigital.apk",
+  "versionCode": 389,
+  "apkUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/3c076744c90fdb72d86619b0acea0f9eac82abc7/LmartDigital.apk",
+  "zipUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/3c076744c90fdb72d86619b0acea0f9eac82abc7/dist-389.zip",
   "mandatory": false,
-  "changelog": "Correção do tamanho e do foco dos avatares na tela de perfis do tema de Ano Novo.",
-  "checksum": "312e9ca7355a07f073bc54caac28a8b6edde77460fde0a4d2f69975a481d9481"
+  "changelog": "Ano Novo 2027 com login centralizado, fogos, perfis e controles em dourado. Zeus Player em primeiro na lista.",
+  "versionName": "1.389",
+  "minimumNativeVersion": 389,
+  "checksum": "0ade67849958e4b9c87b7a7e145dd45aae64e7c51d0bf24eea27457a9b876d0b"
 }
