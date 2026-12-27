@@ -1,10 +1,10 @@
 {
-    "changelog":  "Arena 27 PRO com mosaico de até 4 canais, seleção de áudio, time favorito, agenda e alertas de partidas e gols. As telas simultâneas dependem do aparelho e do plano.",
+    "changelog":  "Arena 27 PRO ajustada para TVs. Menu do Mosaico, botão Início, aviso de jogos e tabela dentro da tela.",
     "minimumNativeVersion":  397,
-    "versionName":  "1.397",
-    "zipUrl":  "https://raw.githubusercontent.com/Balanca02/lmart-updates/8d8de56c6364173d6631141874ad231b763e1869/dist-397.zip",
-    "versionCode":  397,
+    "versionName":  "1.398",
+    "zipUrl":  "https://raw.githubusercontent.com/Balanca02/lmart-updates/c396a54be10bd8a67649f0a71dac876df8372ce7/dist-398.zip",
+    "versionCode":  398,
     "mandatory":  false,
-    "apkUrl":  "https://raw.githubusercontent.com/Balanca02/lmart-updates/8d8de56c6364173d6631141874ad231b763e1869/LmartDigital.apk",
-    "checksum":  "5dc7bf1b73e42e2541edaf0a2a7c01ec8cb4f48913dbf3b505d3813fbbc7d61e"
+    "apkUrl":  "https://raw.githubusercontent.com/Balanca02/lmart-updates/c396a54be10bd8a67649f0a71dac876df8372ce7/LmartDigital.apk",
+    "checksum":  "60bb805e1073583173eedf5f7468afdd3139729c16228c44a6c3663b8fd9fdb3"
 }
