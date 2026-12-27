@@ -1,10 +1,10 @@
 {
-  "changelog": "Arena 27 após escolher o perfil adulto. Jogos do dia, canais, tabela do Brasileirão, time favorito, notícias e vídeos.",
-  "minimumNativeVersion": 389,
-  "versionName": "1.390",
-  "zipUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/71eaa7cf71110bb25424480696a87c833d266bed/dist-390.zip",
-  "versionCode": 390,
+  "changelog": "Arena 27 ajustada à tela da TV, com margens de segurança, navegação compacta e filtros organizados.",
+  "apkUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/9c6ef8bff7d153439bceba0d24e6d1dc5de1aef1/LmartDigital.apk",
+  "versionCode": 391,
+  "versionName": "1.391",
+  "zipUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/9c6ef8bff7d153439bceba0d24e6d1dc5de1aef1/dist-391.zip",
   "mandatory": false,
-  "apkUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/71eaa7cf71110bb25424480696a87c833d266bed/LmartDigital.apk",
-  "checksum": "15317524b1f8c2d2cfff201a71fbc94bd8a240d0e3691eabf8570b36ceef63ee"
+  "minimumNativeVersion": 389,
+  "checksum": "a52a70c378a62d4955c2ee6c9487708ac2be09c0949acd1ee509a97b9703f6b7"
 }
