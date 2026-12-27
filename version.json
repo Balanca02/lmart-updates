@@ -1,10 +1,10 @@
 {
-  "mandatory": false,
-  "zipUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/4636a5172cf0751cb8f550f41bea4d60df3b58eb/dist-386.zip",
-  "versionCode": 386,
-  "apkUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/4636a5172cf0751cb8f550f41bea4d60df3b58eb/LmartDigital.apk",
-  "versionName": "1.386",
   "minimumNativeVersion": 385,
-  "changelog": "Gerencie servidores pelo site ativacao.lemartcrm.com/android. No APK, escolha o servidor, atualize a DNS e entre para assistir.",
-  "checksum": "c439d7d80467a66127dd2c8932952cbda67557893b6fe72693afa296a6290743"
+  "versionName": "1.387",
+  "versionCode": 387,
+  "apkUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/f877a7f9477369a93eae0c7c32ebd4a77e7264f2/LmartDigital.apk",
+  "changelog": "Feliz Ano Novo! O LMART ganhou um visual azul-noite com fogos, detalhes dourados e destaque para a navegação pelo controle remoto.",
+  "zipUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/f877a7f9477369a93eae0c7c32ebd4a77e7264f2/dist-387.zip",
+  "mandatory": false,
+  "checksum": "58ef05f980aef85e023f08f393f0a4ef69f0b33b2261649ddcd7c64f79c09ded"
 }
