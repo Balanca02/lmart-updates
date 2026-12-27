@@ -1,10 +1,10 @@
 {
+  "versionName": "1.388",
+  "zipUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/15632aec8af9c4f3557d37f966daf087ad9feb38/dist-388.zip",
+  "versionCode": 388,
   "minimumNativeVersion": 385,
-  "versionName": "1.387",
-  "versionCode": 387,
-  "apkUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/f877a7f9477369a93eae0c7c32ebd4a77e7264f2/LmartDigital.apk",
-  "changelog": "Feliz Ano Novo! O LMART ganhou um visual azul-noite com fogos, detalhes dourados e destaque para a navegação pelo controle remoto.",
-  "zipUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/f877a7f9477369a93eae0c7c32ebd4a77e7264f2/dist-387.zip",
+  "apkUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/15632aec8af9c4f3557d37f966daf087ad9feb38/LmartDigital.apk",
   "mandatory": false,
-  "checksum": "58ef05f980aef85e023f08f393f0a4ef69f0b33b2261649ddcd7c64f79c09ded"
+  "changelog": "Correção do tamanho e do foco dos avatares na tela de perfis do tema de Ano Novo.",
+  "checksum": "312e9ca7355a07f073bc54caac28a8b6edde77460fde0a4d2f69975a481d9481"
 }
