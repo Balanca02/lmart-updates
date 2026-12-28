@@ -1,10 +1,10 @@
 {
-    "changelog":  "LMART Studio com abas personalizadas de canais, avisos de novos episódios, Agenda renovada e modo Destaque no Mosaico PRO.",
-    "minimumNativeVersion":  401,
-    "versionName":  "1.401",
-    "zipUrl":  "https://raw.githubusercontent.com/Balanca02/lmart-updates/26a48e8ad47622d48ec467b3ffc7eb565eb5e4fb/dist-401.zip",
-    "versionCode":  401,
-    "mandatory":  false,
-    "apkUrl":  "https://raw.githubusercontent.com/Balanca02/lmart-updates/26a48e8ad47622d48ec467b3ffc7eb565eb5e4fb/LmartDigital.apk",
-    "checksum":  "5d0dad3b12fad069fee563d7140d82ea071e3ca543d64a9c477d99f08215c138"
+  "changelog": "Navegação pelo controle otimizada em canais, filmes e séries. Perfis renovados e diagnóstico detalhado do Doutor LMART com indicadores de recepção e reserva.",
+  "minimumNativeVersion": 408,
+  "versionName": "1.408",
+  "zipUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/6339930d8b7a12a6a70b495e6636c728a8a447eb/dist-408.zip",
+  "versionCode": 408,
+  "mandatory": false,
+  "apkUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/6339930d8b7a12a6a70b495e6636c728a8a447eb/LmartDigital.apk",
+  "checksum": "2b179ad5cec5d7cd678426d0197deba5b849f1a40be658b434f609f78df59f7e"
 }
