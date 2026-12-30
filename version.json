@@ -1,10 +1,10 @@
 {
-  "changelog": "Central de comunicados com sininho, avisos importantes e confirmação de leitura. A prévia do canal fica ao lado da mensagem.",
-  "minimumNativeVersion": 411,
-  "versionName": "1.411",
-  "zipUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/dc6b26b29325af5dc6073d3fc31f62538a744dcc/dist-411.zip",
-  "versionCode": 411,
+  "versionName": "1.412",
+  "zipUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/cc88a0a166378e59fa247da141e1d2f39184931c/dist-412.zip",
+  "apkUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/cc88a0a166378e59fa247da141e1d2f39184931c/LmartDigital.apk",
+  "minimumNativeVersion": 412,
   "mandatory": false,
-  "apkUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/dc6b26b29325af5dc6073d3fc31f62538a744dcc/LmartDigital.apk",
-  "checksum": "f1ca1fbf44b97392803e6a23af7bdd39a4c47bac5b289875fe728ed80cf2d01f"
+  "versionCode": 412,
+  "changelog": "LMART Club para TVs Android autorizadas. Carteira digital, indicações, giro da sorte, pedidos de resgate e avisos de prêmios simulados.",
+  "checksum": "bd2a024f898fe5b2789b289e68ee58745de7ee608c47339742e73a98ee22d2a5"
 }
