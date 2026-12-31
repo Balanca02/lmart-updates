@@ -1,10 +1,10 @@
 {
-  "changelog": "LMART Club com novos convites, metas, carteira e melhorias na troca de conta.",
-  "minimumNativeVersion": 414,
-  "versionName": "1.415",
-  "zipUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/14a6408d1324b58b97fdbf020fd0a3d9fc2691e4/dist-415.zip",
-  "versionCode": 415,
+  "versionName": "1.444",
+  "changelog": "Vision AI+ Vívido opcional no player Android, comparação de imagem e abertura de canais otimizada.",
   "mandatory": false,
-  "apkUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/14a6408d1324b58b97fdbf020fd0a3d9fc2691e4/LmartDigital.apk",
-  "checksum": "1164adf458b8f0cc562905690a1e01bbf63110c9f8e28c516748518f768e74a2"
+  "apkUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/ca03966a2ab481950cbb88a52f343846f9c30c0e/LmartDigital.apk",
+  "versionCode": 444,
+  "minimumNativeVersion": 444,
+  "zipUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/ca03966a2ab481950cbb88a52f343846f9c30c0e/dist-444.zip",
+  "checksum": "d5385f147df36c0fc059c3f14b135569ef9c39905e7756dca27a7752dec08378"
 }
