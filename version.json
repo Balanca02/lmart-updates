@@ -1,10 +1,10 @@
 {
-  "apkUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/ef67dbdb6dc6f51c7fe97f6a49680eb346c9365d/LmartDigital.apk",
+  "changelog": "LMART Club com novos convites, metas, carteira e melhorias na troca de conta.",
   "minimumNativeVersion": 414,
-  "changelog": "Atualizacao Android com depuracao desativada, mantendo compatibilidade com as instalacoes existentes.",
+  "versionName": "1.415",
+  "zipUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/14a6408d1324b58b97fdbf020fd0a3d9fc2691e4/dist-415.zip",
+  "versionCode": 415,
   "mandatory": false,
-  "zipUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/ef67dbdb6dc6f51c7fe97f6a49680eb346c9365d/dist-414.zip",
-  "versionCode": 414,
-  "versionName": "1.414",
-  "checksum": "884cbb470168a84ff4aa42ea72d8c7fb89f3ffa92ba6cdf7a3e1f803848204d9"
+  "apkUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/14a6408d1324b58b97fdbf020fd0a3d9fc2691e4/LmartDigital.apk",
+  "checksum": "1164adf458b8f0cc562905690a1e01bbf63110c9f8e28c516748518f768e74a2"
 }
