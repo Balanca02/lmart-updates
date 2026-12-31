@@ -1,10 +1,10 @@
 {
-  "versionName": "1.412",
-  "zipUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/cc88a0a166378e59fa247da141e1d2f39184931c/dist-412.zip",
-  "apkUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/cc88a0a166378e59fa247da141e1d2f39184931c/LmartDigital.apk",
-  "minimumNativeVersion": 412,
+  "apkUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/ef67dbdb6dc6f51c7fe97f6a49680eb346c9365d/LmartDigital.apk",
+  "minimumNativeVersion": 414,
+  "changelog": "Atualizacao Android com depuracao desativada, mantendo compatibilidade com as instalacoes existentes.",
   "mandatory": false,
-  "versionCode": 412,
-  "changelog": "LMART Club para TVs Android autorizadas. Carteira digital, indicações, giro da sorte, pedidos de resgate e avisos de prêmios simulados.",
-  "checksum": "bd2a024f898fe5b2789b289e68ee58745de7ee608c47339742e73a98ee22d2a5"
+  "zipUrl": "https://raw.githubusercontent.com/Balanca02/lmart-updates/ef67dbdb6dc6f51c7fe97f6a49680eb346c9365d/dist-414.zip",
+  "versionCode": 414,
+  "versionName": "1.414",
+  "checksum": "884cbb470168a84ff4aa42ea72d8c7fb89f3ffa92ba6cdf7a3e1f803848204d9"
 }
